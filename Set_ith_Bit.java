@@ -8,3 +8,4 @@ public class Set_ith_Bit {
 
     }
 }
+//setting a ith bit
